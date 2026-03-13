@@ -1,0 +1,5 @@
+import akshare as ak
+
+macro_china_industrial_production_yoy_df = ak.macro_china_industrial_production_yoy()
+print(macro_china_industrial_production_yoy_df)
+macro_china_industrial_production_yoy_df.to_excel("/Users/shanzhongxu/Downloads/industrialProduction.xlsx")

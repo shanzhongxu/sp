@@ -1,0 +1,1 @@
+# https://cn.investing.com/indices/usdollar-historical-data

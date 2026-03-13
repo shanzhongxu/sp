@@ -1,0 +1,147 @@
+{
+  "target": "22.50.2.235:6665",
+  "timestamp": "2025-12-26 20:53:55",
+  "tcp_connected": true,
+  "protocol_tests": [
+    {
+      "probe_name": "IRC_NICK",
+      "has_response": false,
+      "response_hex": "",
+      "response_text": "",
+      "success": false
+    },
+    {
+      "probe_name": "IRC_USER",
+      "has_response": false,
+      "response_hex": "",
+      "response_text": "",
+      "success": false
+    },
+    {
+      "probe_name": "IRC_FULL",
+      "has_response": false,
+      "response_hex": "",
+      "response_text": "",
+      "success": false
+    },
+    {
+      "probe_name": "HTTP_GET",
+      "has_response": false,
+      "response_hex": "",
+      "response_text": "",
+      "success": false
+    },
+    {
+      "probe_name": "HTTP_HEAD",
+      "has_response": false,
+      "response_hex": "",
+      "response_text": "",
+      "success": false
+    },
+    {
+      "probe_name": "MINECRAFT_PING",
+      "has_response": false,
+      "response_hex": "",
+      "response_text": "",
+      "success": false
+    },
+    {
+      "probe_name": "QUAKE_STATUS",
+      "has_response": false,
+      "response_hex": "",
+      "response_text": "",
+      "success": false
+    },
+    {
+      "probe_name": "SOURCE_QUERY",
+      "has_response": false,
+      "response_hex": "",
+      "response_text": "",
+      "success": false
+    },
+    {
+      "probe_name": "HELP",
+      "has_response": false,
+      "response_hex": "",
+      "response_text": "",
+      "success": false
+    },
+    {
+      "probe_name": "INFO",
+      "has_response": false,
+      "response_hex": "",
+      "response_text": "",
+      "success": false
+    },
+    {
+      "probe_name": "STATUS",
+      "has_response": false,
+      "response_hex": "",
+      "response_text": "",
+      "success": false
+    },
+    {
+      "probe_name": "VERSION",
+      "has_response": false,
+      "response_hex": "",
+      "response_text": "",
+      "success": false
+    },
+    {
+      "probe_name": "BINARY_00",
+      "has_response": false,
+      "response_hex": "",
+      "response_text": "",
+      "success": false
+    },
+    {
+      "probe_name": "BINARY_FF",
+      "has_response": false,
+      "response_hex": "",
+      "response_text": "",
+      "success": false
+    },
+    {
+      "probe_name": "BINARY_01",
+      "has_response": false,
+      "response_hex": "",
+      "response_text": "",
+      "success": false
+    },
+    {
+      "probe_name": "LOGIN",
+      "has_response": false,
+      "response_hex": "",
+      "response_text": "",
+      "success": false
+    },
+    {
+      "probe_name": "AUTH",
+      "has_response": false,
+      "response_hex": "",
+      "response_text": "",
+      "success": false
+    },
+    {
+      "probe_name": "PING",
+      "has_response": false,
+      "response_hex": "",
+      "response_text": "",
+      "success": false
+    },
+    {
+      "probe_name": "USER_223",
+      "has_response": false,
+      "response_hex": "",
+      "response_text": "",
+      "success": false
+    },
+    {
+      "probe_name": "USER_44444444",
+      "has_response": false,
+      "response_hex": "",
+      "response_text": "",
+      "success": false
+    }
+  ]
+}

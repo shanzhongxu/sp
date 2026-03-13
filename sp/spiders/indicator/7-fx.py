@@ -1,0 +1,1 @@
+# https://cn.investing.com/currencies/usd-cny-historical-data
